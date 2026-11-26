@@ -1,5 +1,7 @@
 # GiftChecker MCP server
 
+[![GiftChecker MCP connector](https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker/badges/score.svg)](https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker)
+
 Public MCP server for Telegram gift prices: floors, rarity and sales by collection, model, backdrop and gift number. Read-only, no account and no API key. Figures are estimates derived from observed listings and sales, not offers
 to buy or sell.
 
@@ -8,6 +10,7 @@ to buy or sell.
 - Server card: https://giftcheckertg.com/.well-known/mcp.json
 - OpenAPI description of the same data as plain GET endpoints: https://giftcheckertg.com/openapi.json
 - Site map for assistants: https://giftcheckertg.com/llms.txt
+- Glama listing: https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker
 - Website: https://giftcheckertg.com
 - Telegram bot (price checks, portfolios): https://t.me/ygift_bot?start=github_readme
 
@@ -63,7 +66,7 @@ Any other MCP client: point it at `https://giftcheckertg.com/mcp` (Streamable HT
 | `get_collection` | Use this for a Telegram gift collection such as "Plush Pepe": lowest published price estimate in Stars, TON and USD, supply. |
 | `get_model` | Use this for one model of a collection (for example Plush Pepe / Heart): rarity, lowest estimate in Stars, TON and USD, price estimate by backdrop and observed asks and sale floors. |
 | `get_backdrop` | Use this for a backdrop colour such as "Black": rarity and observed prices. |
-| `get_symbol` | Use this for a gift symbol (the pattern on a gift, for example "Ruby") and its rarity, in one collection or across all. |
+| `get_symbol` | Use this for a gift symbol (the pattern on a gift, for example "Beetle") and its rarity, in one collection or across all collections. |
 | `get_portfolio` | Use this only when the user names a Telegram @username and wants the gifts that profile publicly shows on its GiftChecker page (/u/<username>): counts. |
 | `top_collections` | Use this for the market overview: which collections trade most, have the lowest or highest ask, or the most listings, with the lowest ask in Stars, TON and USD. |
 | `recent_sales` | Use this for the latest completed sales of a collection or one model in the last 90 days, with price in TON, Stars and USD, the marketplace and the date. |
