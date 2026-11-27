@@ -73,7 +73,7 @@ Any other MCP client: point it at `https://giftcheckertg.com/mcp` (Streamable HT
 | `where_to_buy` | Use this when the user wants to buy: the cheapest stored active listings of a collection, model, backdrop or one numbered gift, each with marketplace, price in Stars. |
 | `compare` | Use this to compare 2 to 5 collections ("Plush Pepe"), models ("Plush Pepe / Heart") or numbered gifts ("plushpepe-9998") by price estimate, rarity and supply in one call. |
 | `search` | Use this when a name may be misspelled, is in Russian or you do not know the kind: fuzzy search over collection, model and backdrop names. |
-| `price_in` | Use this only to convert a price in Telegram Stars into TON or USD at the display rates GiftChecker uses. |
+| `price_in` | Use this only to convert a price in Telegram Stars into TON (GRAM) or USD at the display rates GiftChecker uses. |
 
 Generated from the server's own tool table (version 1.1.0).
 
