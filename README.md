@@ -13,6 +13,7 @@ to buy or sell.
 - Glama listing: https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker
 - Website: https://giftcheckertg.com
 - Telegram bot (price checks, portfolios): https://t.me/ygift_bot?start=github_readme
+- Alerts channel: https://t.me/INTERNATIONALTOXIC
 
 Ask your assistant, for example: "What is the floor price of Plush Pepe on Telegram?" Every answer carries the canonical
 giftcheckertg.com page of the collection, model or gift (`/c/<collection>`, `/c/<collection>/<model>`,
@@ -76,6 +77,29 @@ Any other MCP client: point it at `https://giftcheckertg.com/mcp` (Streamable HT
 | `price_in` | Use this only to convert a price in Telegram Stars into TON (GRAM) or USD at the display rates GiftChecker uses. |
 
 Generated from the server's own tool table (version 1.1.0).
+
+## Live Collection Floor Badges (SVG)
+
+Embed live Telegram gift floor price badges (`?theme=dark|light&ccy=stars|ton|usd`) in Markdown, Notion, or docs:
+
+| Collection | Live Floor Badge |
+| --- | --- |
+| Plush Pepe | [![Plush Pepe floor price](https://giftcheckertg.com/badge/c/plush-pepe.svg)](https://giftcheckertg.com/c/plush-pepe) |
+| Durov's Cap | [![Durov's Cap floor price](https://giftcheckertg.com/badge/c/durov%E2%80%99s-cap.svg)](https://giftcheckertg.com/c/durov%E2%80%99s-cap) |
+| Resistance Dog | [![Resistance Dog floor price](https://giftcheckertg.com/badge/c/resistance-dog.svg)](https://giftcheckertg.com/c/resistance-dog) |
+| Scared Cat | [![Scared Cat floor price](https://giftcheckertg.com/badge/c/scared-cat.svg)](https://giftcheckertg.com/c/scared-cat) |
+| Snoop Dogg | [![Snoop Dogg floor price](https://giftcheckertg.com/badge/c/snoop-dogg.svg)](https://giftcheckertg.com/c/snoop-dogg) |
+
+## Live Market Data & Tools
+
+- [Telegram Gifts Market Cap (Live)](https://giftcheckertg.com/market-cap)
+- [Biggest Whale Gift Sales (24h / 7d)](https://giftcheckertg.com/sales)
+- [Telegram Stars to USD, TON, RUB & UAH Calculator](https://giftcheckertg.com/stars-calculator)
+- [Instant Gift & Portfolio Checker](https://giftcheckertg.com/checker)
+- [Telegram Gift Marketplaces Comparison](https://giftcheckertg.com/markets)
+- [Top Public Gift Portfolios Leaderboard](https://giftcheckertg.com/top)
+- Verified Marketplace Relayers & Public Vaults: [Portals (`@GiftsToPortals`)](https://giftcheckertg.com/u/giftstoportals), [MRKT (`@mrktbank`)](https://giftcheckertg.com/u/mrktbank), [Getgems (`@gemsrelayer`)](https://giftcheckertg.com/u/gemsrelayer), [Pavel Durov (`@monk`)](https://giftcheckertg.com/u/monk)
+- [Telegram Alerts Channel (`@INTERNATIONALTOXIC`)](https://t.me/INTERNATIONALTOXIC)
 
 ## Scope and privacy
 
