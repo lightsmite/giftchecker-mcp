@@ -9,11 +9,12 @@ to buy or sell.
 - Documentation: https://ygift.app/mcp-docs
 - Server card: https://ygift.app/.well-known/mcp.json
 - OpenAPI description of the same data as plain GET endpoints: https://ygift.app/openapi.json
+- Public snapshot feed (CC BY 4.0, CDN-cached): https://ygift.app/api/public/snapshot
+- Weekly market reports (CC BY 4.0): https://ygift.app/reports (`{week}.json`, `{week}.csv`)
 - Site map for assistants: https://ygift.app/llms.txt
 - Glama listing: https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker
 - Website: https://ygift.app
 - Telegram bot (price checks, portfolios): https://t.me/ygift_bot?start=github_readme
-- Alerts channel: https://t.me/INTERNATIONALTOXIC
 
 Ask your assistant, for example: "What is the floor price of Plush Pepe on Telegram?" Every answer carries the canonical
 ygift.app page of the collection, model or gift (`/c/<collection>`, `/c/<collection>/<model>`,
@@ -73,36 +74,14 @@ Any other MCP client: point it at `https://ygift.app/mcp` (Streamable HTTP, no a
 | `recent_sales` | Use this for the latest completed sales of a collection or one model in the last 90 days, with price in TON, Stars and USD, the marketplace and the date. |
 | `where_to_buy` | Use this when the user wants to buy: the cheapest stored active listings of a collection, model, backdrop or one numbered gift, each with marketplace, price in Stars. |
 | `compare` | Use this to compare 2 to 5 collections ("Plush Pepe"), models ("Plush Pepe / Heart") or numbered gifts ("plushpepe-9998") by price estimate, rarity and supply in one call. |
-| `search` | Use this when a name may be misspelled, is in Russian or you do not know the kind: fuzzy search over collection, model and backdrop names. |
-| `price_in` | Use this only to convert a price in Telegram Stars into TON (GRAM) or USD at the display rates GiftChecker uses. |
+| `search` | Use this when a name may be misspelled, is in Russian or you do not know the kind: fuzzy search over collection, model, backdrop and symbol names. |
+| `price_in` | Use this only to convert a price in Telegram Stars into TON (GRAM), USD, RUB or UAH at the display rates GiftChecker uses. |
+| `market_movers` | Use this for the biggest 24h or 7d lowest-ask gainers and losers across public collections (from stored ask history). |
+| `market_overview` | Use this for a macro snapshot of the Telegram gifts market plus the latest completed weekly report summary. |
+| `recent_crafts` | Use this for the latest observed public gift crafting events, optionally filtered to one collection. |
+| `price_history` | Use this for a collection's daily price history over 7d, 30d or 90d (ask log + daily sale rollups, no invented points). |
 
-Generated from the server's own tool table (version 1.1.1).
-
-## Live Collection Floor Badges (SVG)
-
-Embed live Telegram gift floor price badges (`?theme=dark|light&ccy=stars|ton|usd`) in Markdown, Notion, or docs:
-
-| Collection | Live Floor Badge |
-| --- | --- |
-| Plush Pepe | [![Plush Pepe floor price](https://ygift.app/badge/c/plush-pepe.svg)](https://ygift.app/c/plush-pepe) |
-| Durov's Cap | [![Durov's Cap floor price](https://ygift.app/badge/c/durov%E2%80%99s-cap.svg)](https://ygift.app/c/durov%E2%80%99s-cap) |
-| Resistance Dog | [![Resistance Dog floor price](https://ygift.app/badge/c/resistance-dog.svg)](https://ygift.app/c/resistance-dog) |
-| Scared Cat | [![Scared Cat floor price](https://ygift.app/badge/c/scared-cat.svg)](https://ygift.app/c/scared-cat) |
-| Snoop Dogg | [![Snoop Dogg floor price](https://ygift.app/badge/c/snoop-dogg.svg)](https://ygift.app/c/snoop-dogg) |
-
-## Live Market Data & Tools
-
-- [Telegram Gifts Market Cap (Live)](https://ygift.app/market-cap)
-- [Weekly Telegram Gifts Market Reports (CSV/JSON, CC BY 4.0)](https://ygift.app/reports)
-- [Open Dataset & API Hub (CC BY 4.0)](https://ygift.app/dataset)
-- [Valuation Methodology](https://ygift.app/methodology)
-- [Biggest Whale Gift Sales (24h / 7d)](https://ygift.app/sales)
-- [Telegram Stars to USD, TON, RUB & UAH Calculator](https://ygift.app/stars-calculator)
-- [Instant Gift & Portfolio Checker](https://ygift.app/checker)
-- [Telegram Gift Marketplaces Comparison](https://ygift.app/markets)
-- [Top Public Gift Portfolios Leaderboard](https://ygift.app/top)
-- Verified Marketplace Relayers & Public Vaults: [Portals (`@GiftsToPortals`)](https://ygift.app/u/giftstoportals), [MRKT (`@mrktbank`)](https://ygift.app/u/mrktbank), [Getgems (`@gemsrelayer`)](https://ygift.app/u/gemsrelayer), [Pavel Durov (`@monk`)](https://ygift.app/u/monk)
-- [Telegram Alerts Channel (`@INTERNATIONALTOXIC`)](https://t.me/INTERNATIONALTOXIC)
+Generated from the server's own tool table (version 1.2.0, 16 tools).
 
 ## Scope and privacy
 
