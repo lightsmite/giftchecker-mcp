@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ygift": {
+      "type": "http",
+      "url": "https://ygift.app/mcp"
+    }
+  }
+}
