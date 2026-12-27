@@ -1,4 +1,4 @@
-# GiftChecker MCP server
+# YGift (GiftChecker) MCP server
 
 [![GiftChecker MCP connector](https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker/badges/score.svg)](https://glama.ai/mcp/connectors/com.giftcheckertg/giftchecker)
 
@@ -19,6 +19,14 @@ to buy or sell.
 Ask your assistant, for example: "What is the floor price of Plush Pepe on Telegram?" Every answer carries the canonical
 ygift.app page of the collection, model or gift (`/c/<collection>`, `/c/<collection>/<model>`,
 `/g/<collection>-<number>`).
+
+## Quick 1-Click Install
+
+[![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=ygift&config=eyJ1cmwiOiAiaHR0cHM6Ly95Z2lmdC5hcHAvbWNwIn0=) [![Install in VS Code](https://img.shields.io/badge/VS%20Code-Install%20MCP-007ACC?logo=visualstudiocode)](vscode:mcp/install?%7B%22name%22%3A%20%22ygift%22%2C%20%22type%22%3A%20%22http%22%2C%20%22url%22%3A%20%22https%3A//ygift.app/mcp%22%7D)
+
+- **Claude Code:** `claude mcp add --transport http ygift https://ygift.app/mcp`
+- **Remote URL (Claude.ai / Cursor / Windsurf / ChatGPT):** `https://ygift.app/mcp`
+- **Stdio bridge (`mcp-remote`):** `npx -y mcp-remote https://ygift.app/mcp`
 
 ## Connect
 
