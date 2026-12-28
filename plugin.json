@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ygift",
+  "version": "1.2.2",
+  "description": "Strictly read-only, zero-auth MCP server for Telegram collectible gift prices (Stars, TON, USD), trait rarity, sales, and cheapest listings.",
+  "author": {
+    "name": "YGift (GiftChecker)",
+    "email": "lightsmite83360@gmail.com",
+    "url": "https://ygift.app"
+  },
+  "homepage": "https://ygift.app/mcp-docs",
+  "repository": "https://github.com/lightsmite/giftchecker-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "telegram",
+    "telegram-gifts",
+    "ton",
+    "collectibles",
+    "pricing",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "YGift (GiftChecker)",
+        "shortDescription": "Telegram collectible gift prices, rarity & listings",
+        "longDescription": "YGift (GiftChecker) exposes 16 strictly read-only, zero-authentication MCP tools for Telegram upgraded collectible gifts: valuations in Stars, TON, and USD, model/backdrop/symbol trait rarity, floor history, recent sales, market movers, cheapest live listings, and public @username portfolios.",
+        "developerName": "YGift",
+        "category": "Finance",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://ygift.app/mcp-docs",
+        "privacyPolicyURL": "https://ygift.app/privacy",
+        "termsOfServiceURL": "https://ygift.app/terms",
+        "defaultPrompt": [
+          "What is Plush Pepe #9998 worth in Stars, TON, and USD?",
+          "Show the cheapest active Plush Pepe listings right now",
+          "Which Telegram gift collections had the highest 24h volume?"
+        ],
+        "brandColor": "#0F172A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
